@@ -8,7 +8,7 @@ if ('serviceWorker' in navigator) {
 // Register SW, Register Push, Send Push
 async function send() {
     // Register Service Worker
-    console.log("Registering Service Wroker...");
+    console.log("Registering Service Worker...");
     const register = await navigator.serviceWorker.register("/serviceWorker.js", {
         scope: "/"
     }).then((reg) =>{
